@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Judy's Appalachia – Online Test</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- ── HEADER ── -->
+  <header class="header">
+    <div class="header-content">
+      <img src="assets/cover.png" class="header-img" alt="Judy's Appalachia Cover">
+      <h1>Judy's Appalachia – Online Test</h1>
+      <img src="assets/cover.png" class="header-img" alt="Judy's Appalachia Cover">
+    </div>
+
+    <!-- Timer Bar -->
+    <div class="timer-bar">
+      <span class="timer-label">⏱ Time Elapsed:</span>
+      <span class="timer-display" id="timerDisplay">00:00</span>
+    </div>
+
+    <!-- Section Tabs (display only) -->
+    <div class="tabs">
+      <div class="tab active">Vocabulary</div>
+      <div class="tab">Comprehension</div>
+      <div class="tab">Cloze</div>
+    </div>
+  </header>
+
+  <!-- ── APP ── -->
+  <main id="app"></main>
+
+  <!-- ── DATA FILES ── -->
+  <script src="data/vocab_bank.js"></script>
+  <script src="data/comp.js"></script>
+  <script src="data/cloze.js"></script>
+  <script src="data/written_questions.js"></script>
+
+  <!-- ── MAIN SCRIPT ── -->
+  <script src="script.js"></script>
+
+</body>
+</html>
